@@ -1,6 +1,6 @@
 # 🔐 The Room — Escape Game
+  <img alt="Frontend" src="es.jpg">
 
-![The Room — Escape Game](./the-room.png)
 
 <!-- Drop your photo in the repo root named "the-room.png" (or update the path above) and it will show here, under the title. -->
 
